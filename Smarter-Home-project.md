@@ -1,4 +1,4 @@
-Building a Smarter Home, not just a "smart" home
+**Building a Smarter Home, not just a "smart" home**
 
 I am building a smarter home.  I don't just want some lights I can turn on/off with an app, or motorized shade(s) that use a remote, I want a home that is setup to centralize the control of these things, add functionality without taking existing functionality away and allow one device to trigger something on another device even if the manufacturer didn't necessarily design either of those devices to actually talk to one another.
 
