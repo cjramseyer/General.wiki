@@ -10,4 +10,4 @@ We currently have a Nest thermostat, but that requires a cloud connection for an
 Our SmartHub is "connected" to the cloud sort of.  It has a connection outside, but only so that we can access it remotely.  There are different ways to set this up and depending on the SmartHub that gets used, one of those ways will work.
 We use Home Assistant and pay a minimal monthly fee to get remote access capability that doesn't require any "holes" to be poked into our security setup.  This makes things more secure in general.
 
-Next...[]
+Next...[Better Security]
