@@ -18,3 +18,4 @@ Third, what about security?  Yeah, what about it, we will come back to this.
 Lastly, all of these things are important, but the amount of data that is collected is staggering.  This also ties into limiting the use of the cloud, but what I have in my house, is no one else business but my own.
 
 
+Next...[One App](https://github.com/cjramseyer/General/wiki/(Chap-2)-One-app)
