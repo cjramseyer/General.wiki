@@ -6,8 +6,8 @@ The principles of my smarter home are:
 
 1. One app to control it all (one app, many makers)
 2. Limited cloud/no-cloud connectivity
-3. Better Security
-4. Favor privacy
+3. Better Security/Favor privacy
+4. Don't defeat original/basic functionality
 
 First, we have lots of different devices, smart thermostat, light switches, light bulbs, security cameras, etc.  All the different things are made by different people and companies.  Every one of them has an app to control it.  Some can also be controlled with Amazon Echo or Google Home, but not all of them.  I want to make it all controlled through a single app on our smartphones without sacrificing existing functionality (I can still turn the light on with a switch on the wall).
 
