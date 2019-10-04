@@ -7,4 +7,10 @@ Put simply, the simple volume of devices and the companies that make them, secur
 Without getting deep into the weeds of securing each device, it's better (and probably easier) to take a much more broad approach.  Protect the entire setup all at once.
 By taking a little time and spending relatively little (how much is your security worth), there are devices made that are much higher quality and designed solely for the purpose of securing the networks that all your smart devices are using.
 
-More to come....
+**Favor Privacy**
+
+All the different IoT devices that exist usually ignore privacy for the sake of function and the "cool" factor.  "Hey look, I can control my dog's watering dish from the other side of the world"  But who cares?  You should care, because while it seems trivial to you, if I start collecting that information along with the temperature of someone's house, and when the mail gets delivered, I can learn a-lot about someone and their habits.  That is useful information for marketing, as well as other more nefarious things.
+
+By favoring privacy, then we can control who has what information, how they get it, when, and why, if at all.
+
+This ties into the no-cloud goal and better security goal.
