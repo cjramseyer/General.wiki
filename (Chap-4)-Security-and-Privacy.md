@@ -14,3 +14,5 @@ All the different IoT devices that exist usually ignore privacy for the sake of 
 By favoring privacy, then we can control who has what information, how they get it, when, and why, if at all.
 
 This ties into the no-cloud goal and better security goal.
+
+Next...[Keep the basic function](https://github.com/cjramseyer/General/wiki/(Chap-5)-Maintain-original-function)
