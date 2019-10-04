@@ -17,5 +17,5 @@ Ok, but what about the app?  The app is to control the smart hub.  It doesn't ha
 
 In our case, we use the Ariela app to connect to Home Assistant our smart home hub.
 
-Next.....[Little/No Cloud connectivity](https://github.com/cjramseyer/General/wiki/(Chap-3)-No-cloud)
+Next.....[Little/No Cloud connectivity](https://github.com/cjramseyer/General/wiki/(Chap-3)-Little-or-No-cloud)
 
