@@ -58,4 +58,4 @@ Our setup now includes all of the following:
 Some of these are still being developed into something more sophisticated like the Audio Video controls.  That is intended for lighting/scene control at some point.  Alerts for things like our sump pump (stops working, overfills, etc.)
 Others work perfectly such as our exterior lighting.
 
-The saga continues with more devices being added, and as I do more automations.
+The saga continues with more devices being added, and as I do more automations.  Follow [along](https://github.com/cjramseyer/General/wiki/(Chap-1)-A-Smarter-Home-project)
