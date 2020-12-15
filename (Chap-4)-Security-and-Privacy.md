@@ -1,3 +1,27 @@
+Security is a huge and often contested topic. Depending on who you talk to and the specific of what needs to be addressed, there are many thoughts and ideas about this.
+
+Personally, I don't believe there is any reason for Google to know how I am using our HVAC.  The Nest will function as a thermostat if it doesn't have a an account connected to it.  This renders any "remote" control non-functional.  It has no local control ability, so HA won't be able to control it either.  This is the first of many things to consider when building/creating a smarthome.
+
+** The Cloud **
+
+Many, a lot actually, of smart devices require an internet and/or cloud connection.  The cloud is just one part, but a very important part.
+This means that like it or not, someone, is getting data from that device.  It's usage, it's setup, etc.
+But is it really necessary.  Some device manufacturers don't think so.
+
+Enter Shelly.  They make light bulbs, various relays, humidity and temperature sensors and some other cool devices.  Shelly has a cloud option, but they don't REQUIRE the use of that option.
+
+The Nest thermostat will function as a thermostat just fine without the internet and a cloud connection.  But why pay all that money for it then?
+
+** IoT **
+
+The Internet of Things a term used for all of the varying devices that connect to control the things in our lives.  Few standards, everyone has their own idea of how these devices should work, and how they should talk to one another, and how the app should look and so on.
+I fundamentally don't care what they do.  Until there is an agreed standard for IoT device communication or some type of protocol, and an agreement on what/how data will be collected, store, and used, I don't choose devices based on one manufacturer.  I choose devices on just a few criteria.
+
+1. Can I integrate the device into HA? (if not, probably not worth the price)
+2. Does it require internet/cloud connectivity to function? (If it does I am probably unlikely to buy it)
+3. Is the device WiFi? (if not, I may find something else, I don't need another hub to manage)
+
+
 **Better security**
 
 Security is one of the most important things to be concerned with when using smart home technology.  This is no secret, and sometimes is seems a bit too much.  The importance of this cannot be overstated.
