@@ -1,0 +1,3 @@
+Enough talking about philosophy and all the things that should be considered.  It sounds like a lot, but it really doesn't have to me.  For me, some of it just seems like it should be common sense.
+
+....
