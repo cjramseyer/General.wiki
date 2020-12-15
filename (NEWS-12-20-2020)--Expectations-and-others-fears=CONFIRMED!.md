@@ -33,7 +33,7 @@ Didn't hear about the outage this morning?  Here are some links:
 
 - [TheVerge](https://www.theverge.com/2020/12/14/22173803/gmail-youtube-google-assistant-docs-down-outage)
 - [CNN](https://www.cnn.com/2020/12/14/tech/google-youtube-gmail-down/index.html)
-- [News Article](https://www.express.co.uk/news/uk/1372308/Google-down-latest-update-Gmail-crash-YouTube-error-alphabet-hack-is-google-working)
+- [Express UK](https://www.express.co.uk/news/uk/1372308/Google-down-latest-update-Gmail-crash-YouTube-error-alphabet-hack-is-google-working)
 
 Early Monday morning, for about an hour, the majority of Google's service were unavailable.  While the individual services themselves weren't "technically" down, Google's authentication system was down preventing users from accessing the various services.  So what, you ask?  An hour early on a Monday morning... Google Classroom was not accessible for students to attend school, Gmail could not be accessed, Google Calendar to check today's appointments didn't work.
 
