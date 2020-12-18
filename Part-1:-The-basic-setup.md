@@ -1,0 +1,10 @@
+Now that you understand my philosophy behind this, I want to share with you my setup.
+
+I am using [Home Assistant](https://www.home-assistant.io/) as my Smarthome hub.  Built with privacy, and security as a priority.
+Home Assistant (HA) is free software and will run on lots of different platforms.  I personally run mine on a Raspberry Pi (rPi 3B+), but I will probably upgrade in the next year to something with a little more horsepower.
+
+There are tons of walk-throughs and videos how to setup HA, besides the documentation on the website itself.  Don't be intimidated.  I have been running HA for about 2 years, and when I started many things in HA were done via YAML.  Now, much of it can be configured in the UI, not to mention that it will discover a lot of things right from the start.  If you already have Philips Hue, or Roku, or many of the other smart devices it integrates with, much of that will be discovered automatically.  My key point here, is don't be intimidated.  HA is certainly very powerful in it's capabilities, but it is not anything that is very difficult.  There is a huge and very engaging community of people who can help with everything from setup, and how do I.....to, I have this complex device that I want to automate in Home Assistant, can someone help me figure that out.
+
+My HA instance is hard-wired on my network.  While it can certainly do WiFi, as the hub, my personal preference is to have this device wired directly into my network.  I also have it on a separate network (VLAN/subnet), with the rest of our smart home devices.  This is strictly separate from our private network.  It was not originally that way, until I upgraded our network at home from a consumer grade WiFi,Router,Firewall,Gateway device to a Prosumer priced, professional grade Ubiquiti UniFi platform.  I will discuss the network in a separate post, however, the basis for my decision to use this gear was simple.  Single platform, Single pain of glass management, cost-effective.
+
+My HA Configuration can be found [here](https://github.com/cjramseyer/home-assistant)
