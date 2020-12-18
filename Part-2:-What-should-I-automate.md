@@ -12,5 +12,19 @@ My daughter for example, even as a teenager, hates the dark.  She still has a ni
 I use Google Location sharing.  This had a couple of main drivers for this method.  I did not want anyone who I might include in the presence detection in HA to have to "install" anything.  Since everyone has a mobile phone, it seemed logical, they will almost always have it with them.
 WiFi is another solution, but I personally turn off my WiFi when not home to save battery life on my phone until/unless I need it.  If I don't remember to turn this on, then this won't work.  This also limits the automations I can drive with presence detection.  So my presence detection is also location detection.
 
-[Presence Detection flow](https://github.com/cjramseyer/nodered/wiki/Presence)
+**Lights**
+
+Lights are easy.  By scheduled, when someone gets home, or leaves, motion, etc.
+
+**Climate/HVAC**
+
+We all want to be comfortable in our homes.  Not too warm or too cold. Me?  I am always cold.
+
+
+There are lots of other things to automate, from holiday lights, to sprinkler systems, to garage doors, etc.
+I use Node-Red for 99% of my automations.  I have a single automation directly in HA to set the theme when the system starts.
+
+All of my automations can be found [here](https://github.com/cjramseyer/nodered/wiki)
+
+Check back often, because just like Home Assistant, my automations in Node-Red change frequently.
 
