@@ -11,13 +11,13 @@ So how do people interact with the smart-home hub?  That is what I am currently 
 
 To solve that, in addition to the single app, I am adding some touchscreens (not a lot, and some for a specific interface purpose, more on that in a minute).  I have added a wireless tablet interface in our media room so we don't have to search for our phones.  A multi-panel interface on a 7" tablet adapted from another configuration posted online.  We can control lights, see the weather at a glance, it is motion sensitive, watch our security cameras, and see the current state of the system.  I plan to add a larger touch screen to our kitchen that will have multiple screens to control everything.  The kitchen (I suspect for most) is central in the function of our house.
 
-![Home](https://github.com/cjramseyer/General/blob/master/MediaRoom1.png)
+![Home](https://github.com/cjramseyer/General/blob/master/images/MediaRoom1.png)
 
-![Lights](https://github.com/cjramseyer/General/blob/master/MediaRoom2.png)
+![Lights](https://github.com/cjramseyer/General/blob/master/images/MediaRoom2.png)
 
-![Climate](https://github.com/cjramseyer/General/blob/master/MediaRoom3.png)
+![Climate](https://github.com/cjramseyer/General/blob/master/images/MediaRoom3.png)
 
-![Security](https://github.com/cjramseyer/General/blob/master/MediaRoom4.png)
+![Security](https://github.com/cjramseyer/General/blob/master/images/MediaRoom4.png)
 
-![Status](https://github.com/cjramseyer/General/blob/master/MediaRoom5.png)
+![Status](https://github.com/cjramseyer/General/blob/master/images/MediaRoom5.png)
 
