@@ -11,6 +11,34 @@ So how do people interact with the smart-home hub?  That is what I am currently 
 
 The main interface is Home Assistant itself, and we use the Home Assistant Companion app for our mobile phones.  I don't install anything any longer that cannot integrate into Home Assistant, therefore nobody else in the house needs to install anything else on their phone except for this single application.  This reduces complexity, battery consumption, etc.  All desirable for other non-technical users.
 
+### Main
+
+![Home](https://github.com/cjramseyer/General/blob/master/images/HA-main.jpg)
+
+### Lights
+
+![Lights](https://github.com/cjramseyer/General/blob/master/images/HA-lights.jpg)
+
+### Climate
+
+![Climate](https://github.com/cjramseyer/General/blob/master/images/HA-climate.jpg)
+
+### Media
+
+![Media](https://github.com/cjramseyer/General/blob/master/images/HA-media.jpg)
+
+### Alarm Clock
+
+![Alarm](https://github.com/cjramseyer/General/blob/master/images/HA-alarm.jpg)
+
+### Security
+
+![Security](https://github.com/cjramseyer/General/blob/master/images/HA-security.jpg)
+
+### System
+
+![System](https://github.com/cjramseyer/General/blob/master/images/HA-system.jpg)
+
 To solve that, in addition to the single app, I am adding some touchscreens (not a lot, and some for a specific interface purpose, more on that in a minute).  I have added a wireless tablet interface in our media room so we don't have to search for our phones.  A multi-panel interface on a 7" tablet adapted from another configuration posted online.  We can control lights, see the weather at a glance, it is motion sensitive, watch our security cameras, and see the current state of the system.  I plan to add a larger touch screen to our kitchen that will have multiple screens to control everything.  The kitchen (I suspect for most) is central in the function of our house.
 
 ![Home](https://github.com/cjramseyer/General/blob/master/images/MediaRoom1.png)
