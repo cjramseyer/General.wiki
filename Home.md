@@ -1,3 +1,5 @@
+![HALogo](https://github.com/cjramseyer/home-assistant/blob/main/images/homeassistant-1920x1080.jpg)
+
 I am a coffee drinking, beer brewing, IT career, techie that likes to learn new things, play with gadgets, and find solutions to practical issues.  Here you will find projects, code, examples of the things I am building and my smarter home project.
 
 I am always interested to try cool new things, especially if it is something my family can use at home and I can build inexpensively and perhaps better than something commercial.  For example, we have a sump pump in our house that runs very frequently in the wet season (spring, or winter thaw).  We have never lived somewhere that had one before.  How do you know its running when we aren't home?  What happens if it stops working AND we AREN'T home?  These were important questions that needed to be addressed.  So this has become a project, and something to fix
