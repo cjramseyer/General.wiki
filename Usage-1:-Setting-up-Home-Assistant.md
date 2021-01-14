@@ -24,6 +24,10 @@ Some of the steps apply to both installations
 
 **NOTE:** The installation of HA itself is pretty easy, but it will take a little time on the rPi.  Keep in mind, using the Raspberry Pi is fine and will work for many things.  The limitations are that you want to limit if not, avoid disk intensive things like the InfluxDB addon.  SD Card have limited writes before they become corrupt or outright fail.
 
+## FAILED! ##
+
+**NOTE:** After a lengthy amount of time to get this stood up, it seems that the device has some sort of failure.  I was able to confirm that the failure (appears to sleep or hibernate) was not due to HA itself, but something in the hardware.  The method below does work, it's just my hardware that failed.  Now I look for another option for something to run HA that has more horsepower and an SSD.
+
 ![Intel NUC](https://github.com/cjramseyer/General/blob/master/images/HA-NUC.jpg)
 
 6. Save the link to download the image (you will use that link in a step further on in the instructions
