@@ -2,7 +2,7 @@ Among all the things that happen in my smart home, much of it depends on sensor 
 
 **Current Sensor integrations**
 
-1. Sump Pump water level sensor (currently being updated)
+1. Sump Pump water level sensor (being updated and redesigned)
 2. Presence (Who is home (or not), how many people are home (drive single user mode), and current location
 3. Climate (temperature and humidity in several rooms, plus outside plus weather conditions, furnace filter tracking)
 4. Home Assistant (uptime, update available, devices online, HA addons running, etc.)
