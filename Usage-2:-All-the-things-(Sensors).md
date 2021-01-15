@@ -13,7 +13,7 @@ Among all the things that happen in my smart home, much of it depends on sensor 
 
 **Planned sensor integrations**
 
-1. Is someone working from home on the phone, in a meeting, giving a presentation
+1. Is someone that is working from home on the phone, in a meeting, or giving a presentation
 2. Doorbell (not a smart doorbell, but a sensor when the dumb doorbell has been triggered)
 3. Door/Window (duh)
 4. Garage doors (used to be integrated, switching the method for this to eliminate an app and the cloud)
