@@ -1,9 +1,9 @@
 You've obviously decided to start thinking about a smart home.  That's why your here, right?
 
-I will outline both of the installations of Home Assistant that I have done.  I started with Home Assistant running on rPi3B+.  That installation has been steadily solid (outside of my own configuration mistakes) until recently when I began to notice a distinctly high utilization of memory.
-The second, and now main, installation runs on an Intel NUC
+I will outline the installations of Home Assistant that I have done.  I started with Home Assistant running on rPi3B+.  That installation has been steadily solid (outside of my own configuration mistakes) until recently when I began to notice a distinctly high utilization of memory.
+The second, and now main, installation runs on a Dell Optiplex Mini PC
 
-Some of the steps apply to both installations
+Some of the steps apply to both the Raspberry Pi and Intel NUC installations.  I suggest reading through the instructions before starting.
 
 1. Open a browser
 2. Navigate to [https://www.home-assistant.io/](https://www.home-assistant.io/)
