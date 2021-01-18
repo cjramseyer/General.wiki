@@ -24,6 +24,14 @@ Some of the steps apply to both installations
 
 **NOTE:** The installation of HA itself is pretty easy, but it will take a little time on the rPi.  Keep in mind, using the Raspberry Pi is fine and will work for many things.  The limitations are that you want to limit if not, avoid disk intensive things like the InfluxDB addon.  SD Card have limited writes before they become corrupt or outright fail.
 
+## SUCCESSFUL UPGRADE!
+
+I have finally upgraded successfully (see the miserable failure further down) to a new installation of HA on ProxMox.  Put simply, ProxMox is a virtualization platform that can do straight up virtual machines, and also containers.  This is my first experience with ProxMox, so taking it slow.  So far so good.  The installation went exactly as it should according to the instructions I followed, and I have been able to adjust my HA VM with no issue.  The next step is adding additional RAM to the machine (currently 4GB, which I have almost fully allocated to HA).
+
+HA on ProxMox installation instructions: [https://community.home-assistant.io/t/installing-home-assistant-using-proxmox/201835](https://community.home-assistant.io/t/installing-home-assistant-using-proxmox/201835)
+
+The only differences in my installation, were the host name and IP addresses chosen for my installation.  I was able to move from my RaspberryPi installation to this new install in just a couple hours.  I chose not to use a back and restore method because my Pi installation was running out of memory, and the previous migration broke my Google Maps integration.  This migration so far has worked perfectly.
+
 ## FAILED! ##
 
 **NOTE:** After a lengthy amount of time to get this stood up, it seems that the device has some sort of failure.  I was able to confirm that the failure (appears to sleep or hibernate) was not due to HA itself, but something in the hardware.  The method below does work, it's just my hardware that failed.  Now I look for another option for something to run HA that has more horsepower and an SSD.
