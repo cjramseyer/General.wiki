@@ -11,6 +11,8 @@ If you can confirm, a device not currently on this list that will function 100% 
 - Lorex security camera systems
 - NodeMCU, ESP8266, ESP32 based devices flashed using ESPHome
 - Canon Printer Ink Monitor
+- Any android device with the Home Assistant Companion app over WiFi (wifi only tablets)
+- Android Tablet via Fully Kiosk
 
 If the device you are looking for is NOT on this list, then I cannot confirm that it will work without internet and/or cloud connectivity.
 Such devices would include but are certainly not limited to, Amazon Echo devices, Google Home devices, Nest devices, etc.
