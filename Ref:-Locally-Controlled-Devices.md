@@ -2,7 +2,7 @@ There are a ton of IoT devices available.  Some work better than others, and som
 
 This list is my attempt at curating a definitive list of locally controllable devices (cloud optional, but not required)
 I have either used the device myself, or have gotten confirmation from someone with direct knowledge that the device has local control available.
-If you can confirm, a device not currently on this list that will function 100% without an internet or cloud connection, add an entry [here]()
+If you can confirm, a device not currently on this list that will function 100% without an internet or cloud connection, add an entry [here](https://github.com/cjramseyer/General/issues)
 
 - Shelly [shelly.cloud](https://shelly.cloud/)
 - Lorex security camera systems
