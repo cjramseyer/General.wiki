@@ -30,7 +30,7 @@ I have finally upgraded successfully (see the miserable failure further down) to
 
 HA on ProxMox installation instructions: [https://community.home-assistant.io/t/installing-home-assistant-using-proxmox/201835](https://community.home-assistant.io/t/installing-home-assistant-using-proxmox/201835)
 
-The only differences in my installation, were the host name and IP addresses chosen for my installation.  I was able to move from my RaspberryPi installation to this new install in just a couple hours.  I chose not to use a back and restore method because my Pi installation was running out of memory, and the previous migration broke my Google Maps integration.  This migration so far has worked perfectly.
+The only differences in my installation, were the host name and IP addresses chosen for my installation.  I was able to move from my RaspberryPi installation to this new install in just a couple hours.  I chose not to use a backup and restore method because my Pi installation was running out of memory, and the previous migration broke my Google Maps integration.  This migration so far has worked perfectly.
 
 ## FAILED! ##
 
