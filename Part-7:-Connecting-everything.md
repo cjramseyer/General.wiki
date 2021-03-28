@@ -19,13 +19,13 @@ Network and subnets can vary in size and number of devices.
 If possible the way I suggest confiring the network (and similar to mine) is the following:
 
 Supported by all brands a router configurations
-Network 1 (the default) - Used for initial setup and management of network devices
+- Network 1 (the default) - Used for initial setup and management of network devices
 
-Network 2 (if supported) - for private devices (phones, tablets, computers, etc.)  - These are the devices used for checking email, browsing the internet and doing daily tasks such as banking and other things that should be consider "private".
+- Network 2 (if supported) - for private devices (phones, tablets, computers, etc.)  - These are the devices used for checking email, browsing the internet and doing daily tasks such as banking and other things that should be consider "private".
 
-Network 3 - IoT devices, smart switches, lights, sensors, etc. AND where your smart home hub would also be located
+- Network 3 - IoT devices, smart switches, lights, sensors, etc. AND where your smart home hub would also be located
 
-Network 4 - Guest devices (phones, tablets, PCs of friends and visitors) - there is little reason for anybody visiting to have anything more than internet access.  The internet is the only thing this network should have access to
+- Network 4 - Guest devices (phones, tablets, PCs of friends and visitors) - there is little reason for anybody visiting to have anything more than internet access.  The internet is the only thing this network should have access to
 
 
 This is a great start and separates devices by major category.  Of course, this can be much more complex, and there are tons of opinions and examples.  Including splitting the IoT devices between those that require an internet connection such as the Amazon Echo and those that need no internet access such as a custom built smart sensor.
